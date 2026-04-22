@@ -162,7 +162,7 @@ def make_all_distances_slide(prs):
     header(slide, "Repeated for 4 distance metrics",
            "same procedure, different way of measuring distance")
     slide.shapes.add_picture(os.path.join(ASSETS, "baseline_boxplots_all.png"),
-                              Inches(0.4), Inches(1.55), width=Inches(12.5))
+                              Inches(0.4), Inches(1.55), height=Inches(5.5))
 
 
 def make_k_selection_slide(prs):
@@ -243,10 +243,10 @@ def make_wrong_slide(prs):
     header(slide, "Examples the baseline got wrong",
            "each panel shows the true label and the predicted label")
     slide.shapes.add_picture(os.path.join(ASSETS, "raw_mistakes.png"),
-                              Inches(0.5), Inches(1.55), width=Inches(9.0))
-    add_text(slide, Inches(9.8), Inches(1.8), Inches(3.3), Inches(0.5),
+                              Inches(0.5), Inches(1.55), height=Inches(5.5))
+    add_text(slide, Inches(8.5), Inches(1.8), Inches(4.5), Inches(0.5),
              "what we noticed", size=18, bold=True, color=CSUB_BLUE)
-    add_text(slide, Inches(9.8), Inches(2.3), Inches(3.3), Inches(5.0),
+    add_text(slide, Inches(8.5), Inches(2.3), Inches(4.5), Inches(5.0),
              "digits live at different\n"
              "positions in the frame.\n\n"
              "several are tilted or\n"
@@ -310,7 +310,7 @@ def make_pipeline_perdigit_slide(prs):
     header(slide, "Pipeline, one column per class",
            "each digit flowing through every stage")
     slide.shapes.add_picture(os.path.join(ASSETS, "pipeline_all_digits.png"),
-                              Inches(0.3), Inches(1.6), width=Inches(12.7))
+                              Inches(0.3), Inches(1.6), height=Inches(5.5))
 
 
 def make_stage_bbox_slide(prs):
@@ -458,9 +458,9 @@ def make_extras_slide(prs):
     header(slide, "Where the model still fails",
            "even with preprocessing, these are the hard cases")
     slide.shapes.add_picture(os.path.join(FIG, "confusion_matrix.png"),
-                              Inches(0.3), Inches(1.55), height=Inches(5.7))
+                              Inches(0.3), Inches(1.55), height=Inches(4.9))
     slide.shapes.add_picture(os.path.join(ASSETS, "preprocessed_failures.png"),
-                              Inches(6.8), Inches(1.55), height=Inches(5.7))
+                              Inches(6.2), Inches(1.55), height=Inches(4.9))
 
 
 def make_conclusion_slide(prs):
