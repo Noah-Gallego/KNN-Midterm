@@ -97,7 +97,7 @@ def make_data_slide(prs):
     add_text(slide, Inches(8.0), Inches(1.7), Inches(5.0), Inches(0.5),
              "split", size=18, bold=True, color=CSUB_BLUE)
     add_text(slide, Inches(8.0), Inches(2.1), Inches(5.0), Inches(1.8),
-             "100 training images (10 per class)\n20 held-out test images\n10 custom digits we drew ourselves",
+             "100 training images (10 per class)\n20 unknown test images\n10 custom digits we drew ourselves",
              size=16, color=INK)
     add_text(slide, Inches(8.0), Inches(4.0), Inches(5.0), Inches(0.5),
              "notes", size=18, bold=True, color=CSUB_BLUE)
