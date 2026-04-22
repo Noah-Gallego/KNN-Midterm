@@ -1,0 +1,5 @@
+distance,k_1se,accuracy,se
+euclidean,1,0.3622,0.0016
+manhattan,1,0.3622,0.0016
+chebyshev,2,0.0918,0.0010
+minkowski,1,0.3622,0.0016
