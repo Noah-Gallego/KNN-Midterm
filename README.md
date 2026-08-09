@@ -10,6 +10,14 @@ Coursework project for handwritten digit classification using k-nearest neighbor
 
 The dataset contains 32×32 binary images for digits 0–9. The project compares four distance metrics on raw and preprocessed data and includes cross-validation, visual analysis, failure examples, and a presentation deck.
 
+## Tech stack
+
+- Python
+- NumPy
+- Matplotlib
+- Pillow
+- python-pptx
+
 ## Repository contents
 
 - `knn.py` — data loading, preprocessing, distance functions, KNN, and cross-validation
