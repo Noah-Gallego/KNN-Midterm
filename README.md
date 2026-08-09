@@ -1,33 +1,38 @@
 # KNN Midterm
 
-Handwritten digit classification (0-9, 32x32 binary images) using k-nearest neighbors in vanilla NumPy.
+Coursework project for handwritten digit classification using k-nearest neighbors in vanilla NumPy.
 
-## Layout
+## Overview
 
-- `knn.py` - distance functions, data loader, preprocessing pipeline, KNN, cross-validation. Run directly to cross-validate all 4 distance metrics on preprocessed data.
-- `data/` - PNG and TXT copies of the dataset, plus custom hand-drawn digits
-- `figures/` - presentation figures (accuracy vs k, confusion matrix, failures, class map)
-- `preprocess/` - pipeline stage visualization
-- `slides/` - CSU Bakersfield-styled figures and the `build_pptx.py` deck builder
-- `KNN_Presentation.pptx` - final slide deck
+The dataset contains 32×32 binary images for digits 0–9. The project compares four distance metrics on raw and preprocessed data and includes cross-validation, visual analysis, failure examples, and a presentation deck.
 
-## Running
+## Repository contents
+
+- `knn.py` — data loading, preprocessing, distance functions, KNN, and cross-validation
+- `data/` — PNG and TXT dataset copies plus custom hand-drawn digits
+- `figures/` — accuracy, confusion matrix, failure, and class-map figures
+- `preprocess/` — preprocessing-stage visualizations
+- `slides/` — CSU Bakersfield-styled figures and deck builder
+- `KNN_Presentation.pptx` — final presentation
+
+## Usage
+
+Install the dependencies used by the scripts:
 
 ```bash
 pip install numpy matplotlib Pillow python-pptx
-python knn.py                       # preprocessed 5,000-trial CV, saves boxplot_accuracy.png
-python figures/accuracy_vs_k.py     # accuracy vs k plot
-python figures/confusion_matrix.py  # 10x10 confusion matrix
-python slides/build_pptx.py         # rebuild KNN_Presentation.pptx
+python knn.py
+python figures/accuracy_vs_k.py
+python figures/confusion_matrix.py
+python slides/build_pptx.py
 ```
 
-## Results
+The main script performs cross-validation and saves `boxplot_accuracy.png`. Individual figure scripts require their referenced data and results to be available.
 
-| distance  | best k | accuracy (raw) | accuracy (preprocessed) |
-|-----------|--------|----------------|-------------------------|
-| euclidean | 1      | 36.2%          | 73.2%                   |
-| manhattan | 1      | 36.2%          | 72.1%                   |
-| chebyshev | 2      |  9.2%          | 71.2%                   |
-| minkowski | 1      | 36.2%          | 74.0%                   |
+## Recorded results
 
-Cross-validation: 85/15 shuffled splits, 5,000 trials per k.
+The README's existing experiment table reports preprocessed accuracies of 73.2% for Euclidean, 72.1% for Manhattan, 71.2% for Chebyshev, and 74.0% for Minkowski. The reported protocol used shuffled 85/15 splits and 5,000 trials per k.
+
+## Academic context
+
+This is CSU Bakersfield coursework. No license is declared; dataset and course materials retain their original rights and attribution.
