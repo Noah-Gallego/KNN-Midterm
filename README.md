@@ -2,6 +2,10 @@
 
 Coursework project for handwritten digit classification using k-nearest neighbors in vanilla NumPy.
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,numpy&theme=light" alt="Python and NumPy" />
+</p>
+
 ## Overview
 
 The dataset contains 32×32 binary images for digits 0–9. The project compares four distance metrics on raw and preprocessed data and includes cross-validation, visual analysis, failure examples, and a presentation deck.
