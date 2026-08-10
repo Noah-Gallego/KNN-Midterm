@@ -16,14 +16,6 @@ The dataset contains 32×32 binary images for digits 0–9. The project compares
 
 The chart compares cross-validation accuracy across neighbor counts and distance metrics.
 
-## Tech stack
-
-- Python
-- NumPy
-- Matplotlib
-- Pillow
-- python-pptx
-
 ## Repository contents
 
 - `knn.py` — data loading, preprocessing, distance functions, KNN, and cross-validation
