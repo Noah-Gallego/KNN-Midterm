@@ -10,6 +10,12 @@ Coursework project for handwritten digit classification using k-nearest neighbor
 
 The dataset contains 32×32 binary images for digits 0–9. The project compares four distance metrics on raw and preprocessed data and includes cross-validation, visual analysis, failure examples, and a presentation deck.
 
+## Preview
+
+![KNN accuracy by distance metric](https://noah-readme-assets-v4.vercel.app/KNN-Midterm/accuracy_vs_k.png)
+
+The chart compares cross-validation accuracy across neighbor counts and distance metrics.
+
 ## Tech stack
 
 - Python
