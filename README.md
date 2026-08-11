@@ -46,3 +46,17 @@ The README's existing experiment table reports preprocessed accuracies of 73.2% 
 ## Academic context
 
 This is CSU Bakersfield coursework. No license is declared; dataset and course materials retain their original rights and attribution.
+
+> [!IMPORTANT]
+> The reported accuracy table is preserved project output; rerun the scripts with the included data before treating it as a reproducible benchmark.
+
+## Analysis flow
+
+```mermaid
+flowchart LR
+    A[PNG and TXT digit data] --> B[Preprocessing]
+    B --> C[Distance metric]
+    C --> D[K-nearest neighbors]
+    D --> E[Cross-validation]
+    E --> F[Figures and presentation]
+```
